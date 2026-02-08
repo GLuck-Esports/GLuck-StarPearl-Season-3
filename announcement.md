@@ -54,7 +54,6 @@
 - Integrity, eligibility, and conduct rules are defined in the official rulebook
 - Any disqualification decisions will be published at the time of enforcement
 - Only one team per organization may participate.
-- Teams must confirm participation by March 12th. Failure to do so will result in the slot being passed to the next registered team
 - Rules are objective, transparent, and applied equally to all participants
 - GLuck Esports reserves the right to deny participation to any team or player with an active VAC ban or known integrity violations.
 
