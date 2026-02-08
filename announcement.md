@@ -27,7 +27,7 @@
 - Registration: first-come, first-served
 - Fee: $2000 per team
 - Registration opens July 6, 2026 at 17:00 MSK.
-- Teams must confirm participation by March 12th. Failure to do so will result in the slot being passed to the next registered team
+- Teams must confirm participation by July 30th. Failure to do so will result in the slot being passed to the next registered team
 - A sign-up is considered valid only after the payment is completed. From the moment you receive the payment link, you have 72 hours to finalize the payment in order to secure your spot. If you do not complete the purchase in time, the slot will be forwarded to the next team on the list.
 
 ## Prize Pool
