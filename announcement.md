@@ -6,7 +6,7 @@
 
 ## Event Structure and Format
 - **GLuck StarPearl Season 3:**
-  - Dates: 29th - 31th January 2027
+  - Dates: 29th - 31st January 2027
   - Tournament format: LAN
   - Teams: 12
   - Group stage format: 2 GSL Group, 8 teams, all matches Bo3. 4 teams advance to the Playoffs
